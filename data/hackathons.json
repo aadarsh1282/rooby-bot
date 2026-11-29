@@ -63,13 +63,6 @@
     "source": "Devpost"
   },
   {
-    "title": "Blackout 2026",
-    "url": "https://blackout-2026.devpost.com/",
-    "start_date": "Nov 28, 2026",
-    "location": "Coimbatore , TamilNadu",
-    "source": "Devpost"
-  },
-  {
     "title": "Brewing Codes 4.0",
     "url": "https://brewing-codes-4-0.devpost.com/",
     "start_date": "Mar 12 - 27, 2028",
@@ -88,13 +81,6 @@
     "url": "https://build-beyond.devpost.com/",
     "start_date": "Mar 01 - 15, 2027",
     "location": "Online",
-    "source": "Devpost"
-  },
-  {
-    "title": "Buildsgiving - Lovable Build Event",
-    "url": "https://buildsgiving.devpost.com/",
-    "start_date": "Nov 28 - 29, 2026",
-    "location": "Cupertino Library [Room 201]",
     "source": "Devpost"
   },
   {
@@ -270,13 +256,6 @@
     "url": "https://hack-peel.devpost.com/",
     "start_date": "Dec 12 - 13, 2026",
     "location": "The Woodlands Secondary School",
-    "source": "Devpost"
-  },
-  {
-    "title": "HACKRISE'26",
-    "url": "https://hackrise-26.devpost.com/",
-    "start_date": "Nov 29, 2026 - Jan 31, 2027",
-    "location": "Online",
     "source": "Devpost"
   },
   {
@@ -504,6 +483,13 @@
     "source": "Devpost"
   },
   {
+    "title": "Sapiens: A hackathon for human intelligence",
+    "url": "https://sapiens-hackathon.devpost.com/",
+    "start_date": "Dec 05, 2026",
+    "location": "Entrepreneurs First",
+    "source": "Devpost"
+  },
+  {
     "title": "SC Quantathon v4",
     "url": "https://sc-quantathon-v4.devpost.com/",
     "start_date": "Oct 23 - 24, 2027",
@@ -605,6 +591,13 @@
     "title": "WiCS Hackathon",
     "url": "https://wics-hackathon.devpost.com/",
     "start_date": "Feb 28 - Mar 02, 2027",
+    "location": "Online",
+    "source": "Devpost"
+  },
+  {
+    "title": "Women in Data 2026",
+    "url": "https://women-in-data-2026.devpost.com/",
+    "start_date": "Dec 15 - 18, 2026",
     "location": "Online",
     "source": "Devpost"
   },
