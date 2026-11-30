@@ -84,6 +84,13 @@
     "source": "Devpost"
   },
   {
+    "title": "Build305",
+    "url": "https://build305.devpost.com/",
+    "start_date": "Apr 10 - 11, 2027",
+    "location": "Venue TBA - Miami, FL",
+    "source": "Devpost"
+  },
+  {
     "title": "BurHacks - AI For The Little Things",
     "url": "https://burhacks.devpost.com/",
     "start_date": "Feb 05 - 12, 2027",
@@ -109,6 +116,13 @@
     "url": "https://checkpoint-journeys-hanoi.devpost.com/",
     "start_date": "Mar 19 - 20, 2027",
     "location": "True North International School",
+    "source": "Devpost"
+  },
+  {
+    "title": "Circuitbreak 2026: Software Hackathon",
+    "url": "https://circuitbreak-2026.devpost.com/",
+    "start_date": "Dec 08, 2026",
+    "location": "Gear Innovative International School",
     "source": "Devpost"
   },
   {
@@ -511,13 +525,6 @@
     "source": "Devpost"
   },
   {
-    "title": "STEM For Tomorrow",
-    "url": "https://stem-for-tomorrow.devpost.com/",
-    "start_date": "Nov 30 - Dec 12, 2026",
-    "location": "Online",
-    "source": "Devpost"
-  },
-  {
     "title": "SunnyHacks Jan 2027",
     "url": "https://sunnyhacks-jan-2027.devpost.com/",
     "start_date": "Jan 25 - Feb 01, 2027",
@@ -550,13 +557,6 @@
     "url": "https://techarenax-vcc-s01.devpost.com/",
     "start_date": "Dec 06 - 09, 2026",
     "location": "Online",
-    "source": "Devpost"
-  },
-  {
-    "title": "The Dawn of Superintelligence | Kaya AI Grand Challenge",
-    "url": "https://kaya-ai-grand-challenge.devpost.com/",
-    "start_date": "Nov 29 - Dec 06, 2026",
-    "location": "Mumbai",
     "source": "Devpost"
   },
   {
@@ -599,6 +599,13 @@
     "url": "https://women-in-data-2026.devpost.com/",
     "start_date": "Dec 15 - 18, 2026",
     "location": "Online",
+    "source": "Devpost"
+  },
+  {
+    "title": "Women's Health Research Acceleration Challenge",
+    "url": "https://whrac.devpost.com/",
+    "start_date": "Dec 04 - 06, 2026",
+    "location": "Yale Labs",
     "source": "Devpost"
   },
   {
@@ -680,6 +687,13 @@
     "source": "MLH"
   },
   {
+    "title": "Clemson , SC CUhackit",
+    "url": "https://cuhack.it/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=CUhackit",
+    "start_date": "FEB 20 - 21",
+    "location": "Clemson, SC, US In-Person",
+    "source": "MLH"
+  },
+  {
     "title": "Code of Conduct",
     "url": "http://www.mlh.com/code-of-conduct",
     "start_date": "",
@@ -747,13 +761,6 @@
     "url": "https://www.linkedin.com/company/major-league-hacking/",
     "start_date": "",
     "location": "",
-    "source": "MLH"
-  },
-  {
-    "title": "Lleida , Lleida, Spain HackEPS",
-    "url": "https://hackeps.dev/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=HackEPS",
-    "start_date": "NOV 28 - 29",
-    "location": "Lleida, Lleida, Spain, ES In-Person",
     "source": "MLH"
   },
   {
@@ -862,10 +869,10 @@
     "source": "MLH"
   },
   {
-    "title": "Sheffield , South Yorkshire HackSheffield11",
-    "url": "https://hacksheffield.uk/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=HackSheffield11",
-    "start_date": "NOV 28 - 29",
-    "location": "Sheffield, South Yorkshire, GB In-Person",
+    "title": "San Francisco , CA SF Hacks",
+    "url": "https://sfhacks.io/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=SF+Hacks+",
+    "start_date": "FEB 19 - 21",
+    "location": "San Francisco, CA, US In-Person",
     "source": "MLH"
   },
   {
