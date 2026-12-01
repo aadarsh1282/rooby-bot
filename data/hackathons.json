@@ -7,13 +7,6 @@
     "source": "Devpost"
   },
   {
-    "title": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
-    "url": "https://305codefestdec2026.devpost.com/",
-    "start_date": "Dec 01 - 31, 2026",
-    "location": "Online",
-    "source": "Devpost"
-  },
-  {
     "title": "AdaHacks 2027",
     "url": "https://adahacks-2027.devpost.com/",
     "start_date": "Mar 19 - 21, 2027",
@@ -21,16 +14,16 @@
     "source": "Devpost"
   },
   {
-    "title": "Agentic AI @ UIUC x ElevenLabs: Voice Agents Build Night",
-    "url": "https://agentic-ai-elevenlabs-night.devpost.com/",
-    "start_date": "Nov 30, 2026",
-    "location": "Sunset Studio, Siebel Center for Design",
-    "source": "Devpost"
-  },
-  {
     "title": "AI for Human Impact: A Global BASIS Hackathon",
     "url": "https://basisglobalhackathon.devpost.com/",
     "start_date": "Feb 06 - 13, 2027",
+    "location": "Online",
+    "source": "Devpost"
+  },
+  {
+    "title": "AI for Humanity",
+    "url": "https://ai-for-humanity.devpost.com/",
+    "start_date": "Dec 20 - 27, 2026",
     "location": "Online",
     "source": "Devpost"
   },
@@ -60,6 +53,13 @@
     "url": "https://bisv-hacks-2027.devpost.com/",
     "start_date": "Mar 27, 2027",
     "location": "BASIS Independent Silicon Valley",
+    "source": "Devpost"
+  },
+  {
+    "title": "bitsxlaMarató 2026",
+    "url": "https://bitsxlamarato-2026.devpost.com/",
+    "start_date": "Dec 11 - 13, 2026",
+    "location": "FIB(Facultat d'Informàtica de Barcelona)",
     "source": "Devpost"
   },
   {
@@ -140,6 +140,13 @@
     "source": "Devpost"
   },
   {
+    "title": "Columbia DevFest 2027",
+    "url": "https://columbia-devfest-2027.devpost.com/",
+    "start_date": "Feb 06 - 07, 2027",
+    "location": "Columbia University",
+    "source": "Devpost"
+  },
+  {
     "title": "Cosmo Hacks 2026",
     "url": "https://cosmohacks.devpost.com/",
     "start_date": "Dec 19, 2026 - Jan 18, 2027",
@@ -165,6 +172,13 @@
     "url": "https://tbd-hackathon.devpost.com/",
     "start_date": "Feb 06, 2027",
     "location": "Pennovation Works",
+    "source": "Devpost"
+  },
+  {
+    "title": "delete",
+    "url": "https://lancerhacks-x-32289.devpost.com/",
+    "start_date": "Feb 27 - 28, 2027",
+    "location": "Online",
     "source": "Devpost"
   },
   {
@@ -364,7 +378,7 @@
     "source": "Devpost"
   },
   {
-    "title": "JanHacks 2027",
+    "title": "JanHacks™ 2027",
     "url": "https://janhacks-2027.devpost.com/",
     "start_date": "Jan 01 - Mar 01, 2027",
     "location": "Online",
@@ -392,6 +406,13 @@
     "source": "Devpost"
   },
   {
+    "title": "LancerHacks X",
+    "url": "https://lancerhacks-x-32290.devpost.com/",
+    "start_date": "Feb 27 - 28, 2027",
+    "location": "Mountain View, CA, USA",
+    "source": "Devpost"
+  },
+  {
     "title": "Launchly Project Sprint",
     "url": "https://launchlyapp.devpost.com/",
     "start_date": "Jan 27 - Feb 24, 2027",
@@ -416,6 +437,13 @@
     "title": "MEGA Hackathon 2027",
     "url": "https://megahackathon-27.devpost.com/",
     "start_date": "Feb 14 - 21, 2027",
+    "location": "Online",
+    "source": "Devpost"
+  },
+  {
+    "title": "MOROCCO DEV CHALLENGE 2027",
+    "url": "https://morocco-dev-challenge-2027.devpost.com/",
+    "start_date": "Jan 01 - 08, 2027",
     "location": "Online",
     "source": "Devpost"
   },
@@ -581,6 +609,13 @@
     "source": "Devpost"
   },
   {
+    "title": "Westlake_Chaparrals_Hack",
+    "url": "https://chaparrals.devpost.com/",
+    "start_date": "Dec 05 - 12, 2026",
+    "location": "Online",
+    "source": "Devpost"
+  },
+  {
     "title": "WiCS Geaux Hack 2027",
     "url": "https://wics-geaux-hack-2027.devpost.com/",
     "start_date": "Mar 21, 2027",
@@ -612,13 +647,6 @@
     "title": "Zero-G Hacks",
     "url": "https://zero-g-hacks.devpost.com/",
     "start_date": "Dec 04 - 07, 2026",
-    "location": "Online",
-    "source": "Devpost"
-  },
-  {
-    "title": "Zyrelyx Global AI Hackathon",
-    "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-    "start_date": "Dec 01 - 07, 2026",
     "location": "Online",
     "source": "Devpost"
   },
@@ -687,13 +715,6 @@
     "source": "MLH"
   },
   {
-    "title": "Clemson , SC CUhackit",
-    "url": "https://cuhack.it/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=CUhackit",
-    "start_date": "FEB 20 - 21",
-    "location": "Clemson, SC, US In-Person",
-    "source": "MLH"
-  },
-  {
     "title": "Code of Conduct",
     "url": "http://www.mlh.com/code-of-conduct",
     "start_date": "",
@@ -736,6 +757,13 @@
     "source": "MLH"
   },
   {
+    "title": "Gainesville , Florida Code for Change",
+    "url": "https://code-4-change.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Code+for+Change",
+    "start_date": "JAN 30 - 31",
+    "location": "Gainesville, Florida, US In-Person Diversity Hardware",
+    "source": "MLH"
+  },
+  {
     "title": "Global Hack Week",
     "url": "https://ghw.mlh.com/",
     "start_date": "",
@@ -754,6 +782,27 @@
     "url": "https://www.instagram.com/mlhacks/",
     "start_date": "",
     "location": "",
+    "source": "MLH"
+  },
+  {
+    "title": "Isla Vista , CA SB Hacks XIII",
+    "url": "https://sbhacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=SB+Hacks+XIII",
+    "start_date": "JAN 09 - 10",
+    "location": "Isla Vista, CA, US In-Person Hardware",
+    "source": "MLH"
+  },
+  {
+    "title": "La Jolla , California D DataHacks",
+    "url": "https://datahacks.ds3ucsd.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=DataHacks",
+    "start_date": "JAN 16 - 17",
+    "location": "La Jolla, California, US In-Person Hardware",
+    "source": "MLH"
+  },
+  {
+    "title": "Leeds , West Yorkshire",
+    "url": "https://leedshack.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=LeedsHack+2027",
+    "start_date": "LeedsHack 20",
+    "location": "27 JAN 30 - 31 Leeds, West Yorkshire, GB In-Person",
     "source": "MLH"
   },
   {
@@ -822,7 +871,7 @@
   {
     "title": "Pleasanton , CA Workday Internal Hackathon",
     "url": "https://connect.events.workday.com/aiaf?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Workday+Internal+Hackathon",
-    "start_date": "NOV 30",
+    "start_date": "NOV 29",
     "location": "- DEC 02 Pleasanton, CA, US In-Person",
     "source": "MLH"
   },
@@ -862,20 +911,6 @@
     "source": "MLH"
   },
   {
-    "title": "Raleigh , North Carolina Hack_NCState",
-    "url": "https://hackncstate.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Hack_NCState",
-    "start_date": "FEB 06 - 07",
-    "location": "Raleigh, North Carolina, US In-Person Hardware",
-    "source": "MLH"
-  },
-  {
-    "title": "San Francisco , CA SF Hacks",
-    "url": "https://sfhacks.io/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=SF+Hacks+",
-    "start_date": "FEB 19 - 21",
-    "location": "San Francisco, CA, US In-Person",
-    "source": "MLH"
-  },
-  {
     "title": "TechTogether",
     "url": "https://techtogether.io",
     "start_date": "",
@@ -908,13 +943,6 @@
     "url": "https://hackcanada.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Hack+Canada+2027",
     "start_date": "Canada 20",
     "location": "27 JAN 08 - 10 Toronto, Ontario, CA In-Person Hardware",
-    "source": "MLH"
-  },
-  {
-    "title": "Toronto , Ontario MakeUofT",
-    "url": "http://makeuoft.ca/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=MakeUofT",
-    "start_date": "FEB 13 - 14",
-    "location": "Toronto, Ontario, CA In-Person",
     "source": "MLH"
   },
   {
@@ -953,10 +981,10 @@
     "source": "MLH"
   },
   {
-    "title": "West Lafayette , Indiana InnovateHer",
-    "url": "https://innovateherhacks.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=InnovateHer",
-    "start_date": "FEB 13 - 14",
-    "location": "West Lafayette, Indiana, US In-Person Diversity",
+    "title": "Waterloo , Ontario TechNova",
+    "url": "https://itstechnova.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=TechNova",
+    "start_date": "JAN 22 - 24",
+    "location": "Waterloo, Ontario, CA In-Person Diversity Hardware",
     "source": "MLH"
   },
   {
