@@ -28,10 +28,24 @@
     "source": "Devpost"
   },
   {
+    "title": "Algosoup FDE Hackathon",
+    "url": "https://algosoup-fde-hackathon.devpost.com/",
+    "start_date": "Dec 13, 2026",
+    "location": "Corgi Cafe",
+    "source": "Devpost"
+  },
+  {
     "title": "Arioron Think 2026",
     "url": "https://arioron-think-2026.devpost.com/",
     "start_date": "Dec 10 - 17, 2026",
     "location": "Online",
+    "source": "Devpost"
+  },
+  {
+    "title": "ATM: Agents, Trust & Money | Agentic Payments Hackathon Toronto 2.0",
+    "url": "https://atmhackathon.devpost.com/",
+    "start_date": "Feb 21 - 28, 2027",
+    "location": "Highline Beta Hub",
     "source": "Devpost"
   },
   {
@@ -182,13 +196,6 @@
     "source": "Devpost"
   },
   {
-    "title": "Desert Dev Lab 2027",
-    "url": "https://desert-dev-lab-2027.devpost.com/",
-    "start_date": "Apr 24 - 25, 2027",
-    "location": "Albuquerque, NM, USA",
-    "source": "Devpost"
-  },
-  {
     "title": "DeveloperWeek 2027 Hackathon",
     "url": "https://developerweek-2027-hackathon.devpost.com/",
     "start_date": "Jan 25 - Feb 11, 2027",
@@ -207,6 +214,13 @@
     "url": "https://devnetwork-api-hackathon-2027.devpost.com/",
     "start_date": "Sep 03 - 10, 2027",
     "location": "Santa Clara Convention Center and Online",
+    "source": "Devpost"
+  },
+  {
+    "title": "DragonHacks 2027: Fire and Ice",
+    "url": "https://dragonhacks-2027.devpost.com/",
+    "start_date": "Jan 16 - 17, 2027",
+    "location": "Bossone Research Ctr - Drexel University",
     "source": "Devpost"
   },
   {
@@ -240,7 +254,7 @@
   {
     "title": "FRONTIER//26",
     "url": "https://frontier26.devpost.com/",
-    "start_date": "Dec 04 - 11, 2026",
+    "start_date": "Dec 04 - 24, 2026",
     "location": "Online",
     "source": "Devpost"
   },
@@ -277,6 +291,13 @@
     "url": "https://hack-the-galaxy-2027.devpost.com/",
     "start_date": "Mar 06 - 07, 2027",
     "location": "Applied Sciences Building - SFU Burnaby",
+    "source": "Devpost"
+  },
+  {
+    "title": "Hack the Ridge 2026",
+    "url": "https://hack-the-ridge-2026.devpost.com/",
+    "start_date": "Dec 05, 2026",
+    "location": "Iroquois Ridge Highschool",
     "source": "Devpost"
   },
   {
@@ -595,6 +616,13 @@
     "source": "Devpost"
   },
   {
+    "title": "VandyHacks XIII",
+    "url": "https://vandyhacks-xiii.devpost.com/",
+    "start_date": "Apr 09 - 11, 2027",
+    "location": "Featheringill Hall",
+    "source": "Devpost"
+  },
+  {
     "title": "Vibe Code Animated Maps",
     "url": "https://vibecode-animated-maps.devpost.com/",
     "start_date": "Dec 20, 2026",
@@ -604,7 +632,7 @@
   {
     "title": "VisionHacks",
     "url": "https://visionhacks.devpost.com/",
-    "start_date": "Dec 05, 2026",
+    "start_date": "Jan 30, 2027",
     "location": "Oakville, Canada",
     "source": "Devpost"
   },
@@ -743,13 +771,6 @@
     "source": "MLH"
   },
   {
-    "title": "East Lansing , Michigan SpartaHack",
-    "url": "https://www.spartahack.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=SpartaHack",
-    "start_date": "FEB 06 - 07",
-    "location": "East Lansing, Michigan, US In-Person",
-    "source": "MLH"
-  },
-  {
     "title": "Fellowship FAQ",
     "url": "https://mlh.link/fellowship-faq",
     "start_date": "",
@@ -789,6 +810,13 @@
     "url": "https://sbhacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=SB+Hacks+XIII",
     "start_date": "JAN 09 - 10",
     "location": "Isla Vista, CA, US In-Person Hardware",
+    "source": "MLH"
+  },
+  {
+    "title": "Kingston , Ontario QHacks",
+    "url": "https://qhacks.io/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=QHacks",
+    "start_date": "JAN 29 - 31",
+    "location": "Kingston, Ontario, CA In-Person Hardware",
     "source": "MLH"
   },
   {
@@ -844,7 +872,7 @@
     "title": "Oakville , Ontario",
     "url": "https://hackville.io/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Hackville+2027",
     "start_date": "Hackville 20",
-    "location": "27 JAN 23 - 24 Oakville, Ontario, CA In-Person Diversity Hardware",
+    "location": "27 JAN 23 - 24 Oakville, Ontario, CA In-Person Hardware",
     "source": "MLH"
   },
   {
@@ -869,10 +897,10 @@
     "source": "MLH"
   },
   {
-    "title": "Pleasanton , CA Workday Internal Hackathon",
-    "url": "https://connect.events.workday.com/aiaf?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Workday+Internal+Hackathon",
-    "start_date": "NOV 29",
-    "location": "- DEC 02 Pleasanton, CA, US In-Person",
+    "title": "Patiala , Punjab",
+    "url": "https://makeathon9.mlsctiet.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Makeathon+9.0",
+    "start_date": "Makeathon 9",
+    "location": ".0 JAN 30 - 31 Patiala, Punjab, IN In-Person Hardware",
     "source": "MLH"
   },
   {
