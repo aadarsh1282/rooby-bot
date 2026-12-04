@@ -240,7 +240,7 @@
   {
     "title": "Firebird Hacks 2027",
     "url": "https://firebird-hacks-32077.devpost.com/",
-    "start_date": "Mar 20, 2027",
+    "start_date": "Apr 17, 2027",
     "location": "Arcadia High School - Gym",
     "source": "Devpost"
   },
@@ -252,9 +252,9 @@
     "source": "Devpost"
   },
   {
-    "title": "FRONTIER//26",
-    "url": "https://frontier26.devpost.com/",
-    "start_date": "Dec 04 - 24, 2026",
+    "title": "FrostByte",
+    "url": "https://frost-byte.devpost.com/",
+    "start_date": "Jan 02 - 17, 2027",
     "location": "Online",
     "source": "Devpost"
   },
@@ -298,6 +298,20 @@
     "url": "https://hack-the-ridge-2026.devpost.com/",
     "start_date": "Dec 05, 2026",
     "location": "Iroquois Ridge Highschool",
+    "source": "Devpost"
+  },
+  {
+    "title": "Hack4Service: AcessHack",
+    "url": "https://hack4service-neurohack.devpost.com/",
+    "start_date": "Dec 07 - 18, 2026",
+    "location": "Online",
+    "source": "Devpost"
+  },
+  {
+    "title": "hack55",
+    "url": "https://hack55.devpost.com/",
+    "start_date": "Dec 18 - 21, 2026",
+    "location": "Online",
     "source": "Devpost"
   },
   {
@@ -483,6 +497,13 @@
     "source": "Devpost"
   },
   {
+    "title": "northstar",
+    "url": "https://northstar.devpost.com/",
+    "start_date": "Dec 05, 2026",
+    "location": "DCTRL",
+    "source": "Devpost"
+  },
+  {
     "title": "NSH @RPI 2027",
     "url": "https://nsh-rpi-2027.devpost.com/",
     "start_date": "Jan 30 - 31, 2027",
@@ -625,7 +646,7 @@
   {
     "title": "Vibe Code Animated Maps",
     "url": "https://vibecode-animated-maps.devpost.com/",
-    "start_date": "Dec 20, 2026",
+    "start_date": "Dec 20, 2027",
     "location": "South Plainfield Library",
     "source": "Devpost"
   },
@@ -719,13 +740,6 @@
     "url": "https://fellowship.mlh.com/apply",
     "start_date": "",
     "location": "",
-    "source": "MLH"
-  },
-  {
-    "title": "Athens , Georgia UGAHacks",
-    "url": "https://12.ugahacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=UGAHacks+",
-    "start_date": "FEB 05 - 07",
-    "location": "Athens, Georgia, US In-Person",
     "source": "MLH"
   },
   {
@@ -883,6 +897,13 @@
     "source": "MLH"
   },
   {
+    "title": "Oshawa , Ontario HackHive",
+    "url": "https://www.hackhive.ca/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=HackHive",
+    "start_date": "JAN 29 - 31",
+    "location": "Oshawa, Ontario, CA In-Person Hardware",
+    "source": "MLH"
+  },
+  {
     "title": "Ottawa , Ontario",
     "url": "https://2027.uottahack.ca/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=uOttaHack+9",
     "start_date": "uOttaHack 9",
@@ -953,13 +974,6 @@
     "source": "MLH"
   },
   {
-    "title": "Thrissur , Kerala BeachHack",
-    "url": "https://www.beachhack.in/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=BeachHack+Season+8",
-    "start_date": "Season 8",
-    "location": "FEB 05 - 07 Thrissur, Kerala, IN In-Person",
-    "source": "MLH"
-  },
-  {
     "title": "Toronto , Ontario ElleHacks",
     "url": "https://ellehacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=ElleHacks",
     "start_date": "JAN 29 - 31",
@@ -1013,6 +1027,13 @@
     "url": "https://itstechnova.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=TechNova",
     "start_date": "JAN 22 - 24",
     "location": "Waterloo, Ontario, CA In-Person Diversity Hardware",
+    "source": "MLH"
+  },
+  {
+    "title": "West Lafayette , Indiana Boilermake XIV",
+    "url": "https://boilermake.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Boilermake+XIV",
+    "start_date": "JAN 22 - 24",
+    "location": "West Lafayette, Indiana, US In-Person",
     "source": "MLH"
   },
   {
