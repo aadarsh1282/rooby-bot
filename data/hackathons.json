@@ -14,16 +14,9 @@
     "source": "Devpost"
   },
   {
-    "title": "AI for Human Impact: A Global BASIS Hackathon",
-    "url": "https://basisglobalhackathon.devpost.com/",
+    "title": "AI for Human Impact",
+    "url": "https://aiforhumanimpact.devpost.com/",
     "start_date": "Feb 06 - 13, 2027",
-    "location": "Online",
-    "source": "Devpost"
-  },
-  {
-    "title": "AI for Humanity",
-    "url": "https://ai-for-humanity.devpost.com/",
-    "start_date": "Dec 20 - 27, 2026",
     "location": "Online",
     "source": "Devpost"
   },
@@ -252,6 +245,13 @@
     "source": "Devpost"
   },
   {
+    "title": "ForgeHacks December 2026",
+    "url": "https://forgehacks-december-2026.devpost.com/",
+    "start_date": "Dec 20 - 27, 2026",
+    "location": "Online",
+    "source": "Devpost"
+  },
+  {
     "title": "FrostByte",
     "url": "https://frost-byte.devpost.com/",
     "start_date": "Jan 02 - 17, 2027",
@@ -277,13 +277,6 @@
     "url": "https://h-a-r-d-hack-2027.devpost.com/",
     "start_date": "Jan 30 - 31, 2027",
     "location": "University of California - Jacobs Hall",
-    "source": "Devpost"
-  },
-  {
-    "title": "Hack AI x Stan",
-    "url": "https://hackai-toronto.devpost.com/",
-    "start_date": "Dec 05 - 06, 2026",
-    "location": "Stan HQ - Toronto",
     "source": "Devpost"
   },
   {
@@ -340,13 +333,6 @@
     "url": "https://hackstorm3.devpost.com/",
     "start_date": "Jan 15 - 17, 2027",
     "location": "San Francisco, California, USA",
-    "source": "Devpost"
-  },
-  {
-    "title": "HackSussex GameJam 2026",
-    "url": "https://hacksussex-gamejam-2026.devpost.com/",
-    "start_date": "Dec 05 - 06, 2026",
-    "location": "Brighton",
     "source": "Devpost"
   },
   {
@@ -410,6 +396,13 @@
     "url": "https://hoya-hacks-2027.devpost.com/",
     "start_date": "Jan 22 - 24, 2027",
     "location": "Healey Family Student Center",
+    "source": "Devpost"
+  },
+  {
+    "title": "Interloop AI Hackathon",
+    "url": "https://interloop-ai-hackathon.devpost.com/",
+    "start_date": "Jan 01 - 07, 2027",
+    "location": "Delhi NCR",
     "source": "Devpost"
   },
   {
@@ -525,13 +518,6 @@
     "source": "Devpost"
   },
   {
-    "title": "Open Sourcery F26 Showcase",
-    "url": "https://open-sourcery-f26-showcase.devpost.com/",
-    "start_date": "Dec 04 - 11, 2026",
-    "location": "University of Maryland – Iribe Center",
-    "source": "Devpost"
-  },
-  {
     "title": "OVO Hack 48",
     "url": "https://ovo-hack-48.devpost.com/",
     "start_date": "Dec 18 - 20, 2026",
@@ -578,6 +564,13 @@
     "url": "https://sc-quantathon-v4.devpost.com/",
     "start_date": "Oct 23 - 24, 2027",
     "location": "Watt Family Innovation Center",
+    "source": "Devpost"
+  },
+  {
+    "title": "SpaceXAI x WiCS x Pava Center Hackathon: Idea to Startup",
+    "url": "https://wics-pava-idea-to-startup.devpost.com/",
+    "start_date": "Dec 05, 2026",
+    "location": "Pava Center, Johns Hopkins University",
     "source": "Devpost"
   },
   {
@@ -637,10 +630,24 @@
     "source": "Devpost"
   },
   {
+    "title": "U-Tec Hackathon Gamma",
+    "url": "https://u-tec-hackathon-gamma.devpost.com/",
+    "start_date": "Dec 17 - 18, 2026",
+    "location": "Bharatpur-11, Chitwan",
+    "source": "Devpost"
+  },
+  {
     "title": "VandyHacks XIII",
     "url": "https://vandyhacks-xiii.devpost.com/",
     "start_date": "Apr 09 - 11, 2027",
     "location": "Featheringill Hall",
+    "source": "Devpost"
+  },
+  {
+    "title": "VassarHacks 2026",
+    "url": "https://vassarhacks-2026.devpost.com/",
+    "start_date": "Dec 05, 2026",
+    "location": "Online",
     "source": "Devpost"
   },
   {
@@ -655,13 +662,6 @@
     "url": "https://visionhacks.devpost.com/",
     "start_date": "Jan 30, 2027",
     "location": "Oakville, Canada",
-    "source": "Devpost"
-  },
-  {
-    "title": "Westlake_Chaparrals_Hack",
-    "url": "https://chaparrals.devpost.com/",
-    "start_date": "Dec 05 - 12, 2026",
-    "location": "Online",
     "source": "Devpost"
   },
   {
@@ -682,20 +682,6 @@
     "title": "Women in Data 2026",
     "url": "https://women-in-data-2026.devpost.com/",
     "start_date": "Dec 15 - 18, 2026",
-    "location": "Online",
-    "source": "Devpost"
-  },
-  {
-    "title": "Women's Health Research Acceleration Challenge",
-    "url": "https://whrac.devpost.com/",
-    "start_date": "Dec 04 - 06, 2026",
-    "location": "Yale Labs",
-    "source": "Devpost"
-  },
-  {
-    "title": "Zero-G Hacks",
-    "url": "https://zero-g-hacks.devpost.com/",
-    "start_date": "Dec 04 - 07, 2026",
     "location": "Online",
     "source": "Devpost"
   },
@@ -883,6 +869,13 @@
     "source": "MLH"
   },
   {
+    "title": "Montreal , Quebec",
+    "url": "https://mchacks.ca/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=McHacks+14",
+    "start_date": "McHacks 14",
+    "location": "JAN 16 - 17 Montreal, Quebec, CA In-Person",
+    "source": "MLH"
+  },
+  {
     "title": "Oakville , Ontario",
     "url": "https://hackville.io/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Hackville+2027",
     "start_date": "Hackville 20",
@@ -943,13 +936,6 @@
     "url": "https://fellowship.mlh.com/#programs",
     "start_date": "",
     "location": "",
-    "source": "MLH"
-  },
-  {
-    "title": "Providence , RI Hack@",
-    "url": "https://hackatbrown.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Hack%40Brown+2027",
-    "start_date": "Brown 20",
-    "location": "27 FEB 05 - 07 Providence, RI, US In-Person",
     "source": "MLH"
   },
   {
