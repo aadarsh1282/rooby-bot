@@ -67,14 +67,6 @@
     "source": "Hackeroos"
   },
   {
-    "title": "Campus Clash",
-    "url": "https://www.hackeroos.com.au/#whats-on",
-    "start_date": "Dec 2026",
-    "location": "Perth, Australia",
-    "source": "Hackeroos",
-    "mode": "In-Person"
-  },
-  {
     "title": "Micro - Hackathon | Perth AI Builders",
     "url": "https://www.hackeroos.com.au/#whats-on",
     "start_date": "Dec 2026",
@@ -94,6 +86,14 @@
     "title": "ANZDATA 50th Anniversary Datathon",
     "url": "https://www.hackeroos.com.au/#whats-on",
     "start_date": "Feb 2027",
+    "location": "Adelaide, Australia",
+    "source": "Hackeroos",
+    "mode": "In-Person"
+  },
+  {
+    "title": "2027 SAHMRI Registry Centre Datathon",
+    "url": "https://www.hackeroos.com.au/#whats-on",
+    "start_date": "Mar 2027",
     "location": "Adelaide, Australia",
     "source": "Hackeroos",
     "mode": "In-Person"
