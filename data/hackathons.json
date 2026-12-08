@@ -30,7 +30,7 @@
   {
     "title": "AI Sprouts Winter Hackathon",
     "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
-    "start_date": "Dec 12, 2026",
+    "start_date": "Dec 12 - 13, 2026",
     "location": "Online",
     "source": "Devpost"
   },
@@ -130,13 +130,6 @@
     "url": "https://checkpoint-journeys-hanoi.devpost.com/",
     "start_date": "Mar 19 - 20, 2027",
     "location": "True North International School",
-    "source": "Devpost"
-  },
-  {
-    "title": "Circuitbreak 2026: Software Hackathon",
-    "url": "https://circuitbreak-2026.devpost.com/",
-    "start_date": "Dec 08, 2026",
-    "location": "Gear Innovative International School",
     "source": "Devpost"
   },
   {
@@ -322,13 +315,6 @@
     "source": "Devpost"
   },
   {
-    "title": "HackRift 2026",
-    "url": "https://hackrift-2026-online.devpost.com/",
-    "start_date": "Dec 08 - 09, 2026",
-    "location": "Online",
-    "source": "Devpost"
-  },
-  {
     "title": "hacks test",
     "url": "https://youtube-automation-hackathon.devpost.com/",
     "start_date": "Sep 09 - Dec 10, 2027",
@@ -353,13 +339,6 @@
     "title": "HackTheCure",
     "url": "https://hackthecure.devpost.com/",
     "start_date": "Dec 27, 2026 - Jan 03, 2027",
-    "location": "Online",
-    "source": "Devpost"
-  },
-  {
-    "title": "HackTheFashion Global'26",
-    "url": "https://hackthefashion-global-26.devpost.com/",
-    "start_date": "Dec 08 - 31, 2026",
     "location": "Online",
     "source": "Devpost"
   },
@@ -403,6 +382,13 @@
     "url": "https://hoya-hacks-2027.devpost.com/",
     "start_date": "Jan 22 - 24, 2027",
     "location": "Healey Family Student Center",
+    "source": "Devpost"
+  },
+  {
+    "title": "Innovation AI",
+    "url": "https://innovation-ai.devpost.com/",
+    "start_date": "Jan 15 - 22, 2027",
+    "location": "Online",
     "source": "Devpost"
   },
   {
@@ -473,6 +459,13 @@
     "url": "https://megahackathon-27.devpost.com/",
     "start_date": "Feb 14 - 21, 2027",
     "location": "Online",
+    "source": "Devpost"
+  },
+  {
+    "title": "Mel AI Demo Day & Vice City Game Night",
+    "url": "https://miami-ai-hackathon.devpost.com/",
+    "start_date": "Dec 10, 2026",
+    "location": "miami dade college",
     "source": "Devpost"
   },
   {
@@ -683,7 +676,7 @@
     "title": "Alexandria , Virginia HackBI X",
     "url": "https://hackbi.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=HackBI+X",
     "start_date": "JAN 16 - 17",
-    "location": "Alexandria, Virginia, US In-Person High school",
+    "location": "Alexandria, Virginia, US In-Person High School",
     "source": "MLH"
   },
   {
@@ -746,7 +739,7 @@
     "title": "Gainesville , Florida Code for Change",
     "url": "https://code-4-change.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Code+for+Change",
     "start_date": "JAN 30 - 31",
-    "location": "Gainesville, Florida, US In-Person Diversity Hardware",
+    "location": "Gainesville, Florida, US In-Person Hardware Diversity",
     "source": "MLH"
   },
   {
@@ -788,7 +781,7 @@
     "title": "La Jolla , California DataHacks",
     "url": "https://datahacks.ds3ucsd.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=DataHacks",
     "start_date": "JAN 16 - 17",
-    "location": "La Jolla, California, US In-Person Hardware",
+    "location": "La Jolla, California, US In-Person",
     "source": "MLH"
   },
   {
@@ -872,7 +865,7 @@
     "title": "Patiala , Punjab",
     "url": "https://makeathon9.mlsctiet.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Makeathon+9.0",
     "start_date": "Makeathon 9",
-    "location": ".0 JAN 30 - 31 Patiala, Punjab, IN In-Person Hardware",
+    "location": ".0 JAN 30 - 31 Patiala, Punjab, IN In-Person Hardware Beginner AI",
     "source": "MLH"
   },
   {
@@ -907,7 +900,7 @@
     "title": "Rajpura , Punjab",
     "url": "https://techacks.tech/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Techacks+5.0",
     "start_date": "Techacks 5",
-    "location": ".0 JAN 15 - 16 Rajpura, Punjab, IN In-Person Hardware",
+    "location": ".0 JAN 15 - 16 Rajpura, Punjab, IN In-Person Beginner AI",
     "source": "MLH"
   },
   {
@@ -928,7 +921,7 @@
     "title": "Toronto , Ontario ElleHacks",
     "url": "https://ellehacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=ElleHacks",
     "start_date": "JAN 29 - 31",
-    "location": "Toronto, Ontario, CA In-Person Diversity",
+    "location": "Toronto, Ontario, CA In-Person Diversity Beginner",
     "source": "MLH"
   },
   {
@@ -977,7 +970,7 @@
     "title": "Waterloo , Ontario TechNova",
     "url": "https://itstechnova.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=TechNova",
     "start_date": "JAN 22 - 24",
-    "location": "Waterloo, Ontario, CA In-Person Diversity Hardware",
+    "location": "Waterloo, Ontario, CA In-Person Hardware Diversity Beginner +1 : AI",
     "source": "MLH"
   },
   {
