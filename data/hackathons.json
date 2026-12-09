@@ -518,13 +518,6 @@
     "source": "Devpost"
   },
   {
-    "title": "PromptWarsXSyntaxSquad",
-    "url": "https://promptwarsxsyntaxsquad.devpost.com/",
-    "start_date": "Dec 09, 2026",
-    "location": "Online",
-    "source": "Devpost"
-  },
-  {
     "title": "RebelHacks 2027",
     "url": "https://rebelhacks-2027.devpost.com/",
     "start_date": "Feb 20 - 21, 2027",
@@ -827,10 +820,10 @@
     "source": "MLH"
   },
   {
-    "title": "Oakville , Ontario",
-    "url": "https://hackville.io/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Hackville+2027",
-    "start_date": "Hackville 20",
-    "location": "27 JAN 23 - 24 Oakville, Ontario, CA In-Person Hardware",
+    "title": "North York , Ontario ElleHacks",
+    "url": "https://ellehacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=ElleHacks",
+    "start_date": "JAN 29 - 31",
+    "location": "North York, Ontario, CA In-Person Diversity Beginner",
     "source": "MLH"
   },
   {
@@ -918,10 +911,10 @@
     "source": "MLH"
   },
   {
-    "title": "Toronto , Ontario ElleHacks",
-    "url": "https://ellehacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=ElleHacks",
-    "start_date": "JAN 29 - 31",
-    "location": "Toronto, Ontario, CA In-Person Diversity Beginner",
+    "title": "Thrissur , Kerala BeachHack",
+    "url": "https://www.beachhack.in/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=BeachHack+Season+8",
+    "start_date": "Season 8",
+    "location": "FEB 05 - 07 Thrissur, Kerala, IN In-Person",
     "source": "MLH"
   },
   {
