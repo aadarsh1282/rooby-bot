@@ -21,13 +21,6 @@
     "source": "Devpost"
   },
   {
-    "title": "AI in Finance: Investing & Financial Decisions",
-    "url": "https://ai-in-finance-investing.devpost.com/",
-    "start_date": "Dec 10, 2026 - Jan 10, 2027",
-    "location": "Online",
-    "source": "Devpost"
-  },
-  {
     "title": "AI Sprouts Winter Hackathon",
     "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
     "start_date": "Dec 12 - 13, 2026",
@@ -39,13 +32,6 @@
     "url": "https://algosoup-fde-hackathon.devpost.com/",
     "start_date": "Dec 13, 2026",
     "location": "Corgi Cafe",
-    "source": "Devpost"
-  },
-  {
-    "title": "Arioron Think 2026",
-    "url": "https://arioron-think-2026.devpost.com/",
-    "start_date": "Dec 10 - 17, 2026",
-    "location": "Online",
     "source": "Devpost"
   },
   {
@@ -238,6 +224,13 @@
     "source": "Devpost"
   },
   {
+    "title": "FemmeHacks 2027",
+    "url": "https://femmehacks-2027.devpost.com/",
+    "start_date": "Mar 20, 2027",
+    "location": "University of Pennsylvania - Levine Hall",
+    "source": "Devpost"
+  },
+  {
     "title": "Firebird Hacks 2027",
     "url": "https://firebird-hacks-32077.devpost.com/",
     "start_date": "Apr 17, 2027",
@@ -364,6 +357,13 @@
     "source": "Devpost"
   },
   {
+    "title": "Haxiom Winter Hackathon",
+    "url": "https://haxiom-winter-hackathon-32368.devpost.com/",
+    "start_date": "Jan 09 - 10, 2027",
+    "location": "Redmond, WA, USA",
+    "source": "Devpost"
+  },
+  {
     "title": "HenHacks 2027",
     "url": "https://henhacks2027.devpost.com/",
     "start_date": "Mar 06 - 07, 2027",
@@ -462,20 +462,6 @@
     "source": "Devpost"
   },
   {
-    "title": "Mel AI Demo Day & Vice City Game Night",
-    "url": "https://miami-ai-hackathon.devpost.com/",
-    "start_date": "Dec 10, 2026",
-    "location": "miami dade college",
-    "source": "Devpost"
-  },
-  {
-    "title": "Meltdown Hacks",
-    "url": "https://meltdown-hacks.devpost.com/",
-    "start_date": "Dec 10 - 16, 2026",
-    "location": "Online",
-    "source": "Devpost"
-  },
-  {
     "title": "MOROCCO DEV CHALLENGE 2027",
     "url": "https://morocco-dev-challenge-2027.devpost.com/",
     "start_date": "Jan 01 - 08, 2027",
@@ -525,13 +511,6 @@
     "source": "Devpost"
   },
   {
-    "title": "Ryze Hacks 2026",
-    "url": "https://ryzehacks.devpost.com/",
-    "start_date": "Dec 10 - 18, 2026",
-    "location": "Online",
-    "source": "Devpost"
-  },
-  {
     "title": "SC Quantathon v4",
     "url": "https://sc-quantathon-v4.devpost.com/",
     "start_date": "Oct 23 - 24, 2027",
@@ -549,6 +528,20 @@
     "title": "Steel City Codes Healthcare Hackathon",
     "url": "https://scc-healthcare-hackathon.devpost.com/",
     "start_date": "Jan 01 - 15, 2027",
+    "location": "Online",
+    "source": "Devpost"
+  },
+  {
+    "title": "Stevens QuackHacks 2027",
+    "url": "https://stevens-quackhacks-27.devpost.com/",
+    "start_date": "Feb 06 - 07, 2027",
+    "location": "SIT - Babbio Building",
+    "source": "Devpost"
+  },
+  {
+    "title": "Students in AI Build Challenge",
+    "url": "https://students-in-ai-build-challenge.devpost.com/",
+    "start_date": "Jan 09 - Feb 01, 2027",
     "location": "Online",
     "source": "Devpost"
   },
@@ -578,6 +571,13 @@
     "url": "https://techtotreasure.devpost.com/",
     "start_date": "Mar 03 - 10, 2027",
     "location": "Tully Community Branch Library",
+    "source": "Devpost"
+  },
+  {
+    "title": "TechFiesta'27",
+    "url": "https://techfiesta-27.devpost.com/",
+    "start_date": "Dec 15 - 20, 2026",
+    "location": "Online",
     "source": "Devpost"
   },
   {
@@ -638,18 +638,25 @@
   },
   {
     "title": "Directories & Resources",
-    "url": "/events",
+    "url": "/hackathons",
     "start_date": "",
     "location": "Online / TBA",
     "source": "Hackeroos"
   },
   {
-    "title": "List your eventor hackathon.",
+    "title": "Find your next role.",
     "url": "/login?mode=signup&returnTo=%2Fonboarding",
     "start_date": "",
-    "location": "Online",
+    "location": "Online / TBA",
+    "source": "Hackeroos"
+  },
+  {
+    "title": "List your hackathon.",
+    "url": "https://events.humanitix.com/anzdata-50th-anniversary-datathon",
+    "start_date": "Feb 2027",
+    "location": "Adelaide, Australia",
     "source": "Hackeroos",
-    "mode": "Online"
+    "mode": "In-Person"
   },
   {
     "title": "Makerspaces",
@@ -698,6 +705,13 @@
     "url": "http://www.mlh.com/code-of-conduct",
     "start_date": "",
     "location": "",
+    "source": "MLH"
+  },
+  {
+    "title": "College Station , TX",
+    "url": "https://th27.tamuhack.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=TAMUhack+2027",
+    "start_date": "TAMUhack 20",
+    "location": "27 JAN 30 - 31 College Station, TX, US In-Person",
     "source": "MLH"
   },
   {
@@ -837,7 +851,7 @@
     "title": "Oshawa , Ontario HackHive",
     "url": "https://www.hackhive.ca/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=HackHive",
     "start_date": "JAN 29 - 31",
-    "location": "Oshawa, Ontario, CA In-Person Hardware",
+    "location": "Oshawa, Ontario, CA In-Person",
     "source": "MLH"
   },
   {
@@ -880,13 +894,6 @@
     "url": "https://fellowship.mlh.com/#programs",
     "start_date": "",
     "location": "",
-    "source": "MLH"
-  },
-  {
-    "title": "Providence , RI Hack@",
-    "url": "https://hackatbrown.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Hack%40Brown+2027",
-    "start_date": "Brown 20",
-    "location": "27 FEB 05 - 07 Providence, RI, US In-Person",
     "source": "MLH"
   },
   {
