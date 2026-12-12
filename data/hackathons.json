@@ -21,13 +21,6 @@
     "source": "Devpost"
   },
   {
-    "title": "AI Sprouts Winter Hackathon",
-    "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
-    "start_date": "Dec 12 - 13, 2026",
-    "location": "Online",
-    "source": "Devpost"
-  },
-  {
     "title": "AI-Agentathon",
     "url": "https://ai-agentathon.devpost.com/",
     "start_date": "Jan 12 - 18, 2027",
@@ -161,6 +154,13 @@
     "source": "Devpost"
   },
   {
+    "title": "Daniel H. Plotnick Memorial Computing Competition",
+    "url": "https://dhpmcc.devpost.com/",
+    "start_date": "Mar 13, 2027",
+    "location": "Bergen County Academies",
+    "source": "Devpost"
+  },
+  {
     "title": "Decisions Modeling for Greater Philadelphia",
     "url": "https://tbd-hackathon.devpost.com/",
     "start_date": "Feb 06, 2027",
@@ -259,13 +259,6 @@
     "source": "Devpost"
   },
   {
-    "title": "Global AI and Robotics Hackathon 2026",
-    "url": "https://aimlhacktathon2026.devpost.com/",
-    "start_date": "Dec 12 - 13, 2026",
-    "location": "Online",
-    "source": "Devpost"
-  },
-  {
     "title": "Global FinTech Innovation Challenge 2026",
     "url": "https://global-fintech-2026.devpost.com/",
     "start_date": "Dec 20 - 27, 2026",
@@ -312,13 +305,6 @@
     "url": "https://hack55.devpost.com/",
     "start_date": "Dec 18 - 21, 2026",
     "location": "Online",
-    "source": "Devpost"
-  },
-  {
-    "title": "hack::peel 2026",
-    "url": "https://hack-peel.devpost.com/",
-    "start_date": "Dec 12 - 13, 2026",
-    "location": "The Woodlands Secondary School",
     "source": "Devpost"
   },
   {
@@ -497,6 +483,13 @@
     "source": "Devpost"
   },
   {
+    "title": "NeuroAI Hackathon",
+    "url": "https://neuroai-hackathon.devpost.com/",
+    "start_date": "Dec 13 - 27, 2026",
+    "location": "Online",
+    "source": "Devpost"
+  },
+  {
     "title": "NSH @RPI 2027",
     "url": "https://nsh-rpi-2027.devpost.com/",
     "start_date": "Jan 30 - 31, 2027",
@@ -653,7 +646,7 @@
   {
     "title": "Women in Data 2026",
     "url": "https://women-in-data-2026.devpost.com/",
-    "start_date": "Dec 15 - 18, 2026",
+    "start_date": "Jan 20 - 23, 2027",
     "location": "Online",
     "source": "Devpost"
   },
