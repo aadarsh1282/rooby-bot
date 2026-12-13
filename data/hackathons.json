@@ -7,10 +7,24 @@
     "source": "Devpost"
   },
   {
+    "title": "12 days of AI",
+    "url": "https://12-days-of-ai.devpost.com/",
+    "start_date": "Dec 25, 2026 - Jan 14, 2027",
+    "location": "Online",
+    "source": "Devpost"
+  },
+  {
     "title": "AdaHacks 2027",
     "url": "https://adahacks-2027.devpost.com/",
     "start_date": "Mar 19 - 21, 2027",
     "location": "TBD",
+    "source": "Devpost"
+  },
+  {
+    "title": "Agora Edtech Sprint (HCM)",
+    "url": "https://agora-edtech-sprint-hcm.devpost.com/",
+    "start_date": "Dec 22 - 28, 2026",
+    "location": "Vietnam",
     "source": "Devpost"
   },
   {
@@ -25,13 +39,6 @@
     "url": "https://ai-agentathon.devpost.com/",
     "start_date": "Jan 12 - 18, 2027",
     "location": "Sri Eshwar College of Engineering",
-    "source": "Devpost"
-  },
-  {
-    "title": "Algosoup FDE Hackathon",
-    "url": "https://algosoup-fde-hackathon.devpost.com/",
-    "start_date": "Dec 13, 2026",
-    "location": "Corgi Cafe",
     "source": "Devpost"
   },
   {
@@ -434,6 +441,13 @@
     "source": "Devpost"
   },
   {
+    "title": "Larpathon",
+    "url": "https://larpathon1.devpost.com/",
+    "start_date": "Dec 22, 2026",
+    "location": "Online",
+    "source": "Devpost"
+  },
+  {
     "title": "Launchly Project Sprint",
     "url": "https://launchlyapp.devpost.com/",
     "start_date": "Jan 27 - Feb 24, 2027",
@@ -479,13 +493,6 @@
     "title": "N/A",
     "url": "https://ai-content-engine-hackathon.devpost.com/",
     "start_date": "Feb 02 - Apr 06, 2027",
-    "location": "Online",
-    "source": "Devpost"
-  },
-  {
-    "title": "NeuroAI Hackathon",
-    "url": "https://neuroai-hackathon.devpost.com/",
-    "start_date": "Dec 13 - 27, 2026",
     "location": "Online",
     "source": "Devpost"
   },
