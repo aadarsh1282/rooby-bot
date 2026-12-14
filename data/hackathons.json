@@ -35,13 +35,6 @@
     "source": "Devpost"
   },
   {
-    "title": "AI-Agentathon",
-    "url": "https://ai-agentathon.devpost.com/",
-    "start_date": "Jan 12 - 18, 2027",
-    "location": "Sri Eshwar College of Engineering",
-    "source": "Devpost"
-  },
-  {
     "title": "ATM: Agents, Trust & Money | Agentic Payments Hackathon Toronto 2.0",
     "url": "https://atmhackathon.devpost.com/",
     "start_date": "Feb 21 - 28, 2027",
@@ -112,10 +105,24 @@
     "source": "Devpost"
   },
   {
+    "title": "checkpoint 2 — build it better",
+    "url": "https://checkpoint-2.devpost.com/",
+    "start_date": "Jul 09 - 11, 2027",
+    "location": "Online",
+    "source": "Devpost"
+  },
+  {
     "title": "checkpoint journeys — hanoi",
     "url": "https://checkpoint-journeys-hanoi.devpost.com/",
     "start_date": "Mar 19 - 20, 2027",
     "location": "True North International School",
+    "source": "Devpost"
+  },
+  {
+    "title": "checkpoint x lineage — unfinished business",
+    "url": "https://checkpoint-x-lineage.devpost.com/",
+    "start_date": "Dec 21 - 27, 2026",
+    "location": "Online",
     "source": "Devpost"
   },
   {
@@ -154,6 +161,13 @@
     "source": "Devpost"
   },
   {
+    "title": "CruzHacks 2027",
+    "url": "https://cruzhacks27.devpost.com/",
+    "start_date": "Jan 16 - 17, 2027",
+    "location": "UC Santa Cruz - Stevenson Event Center",
+    "source": "Devpost"
+  },
+  {
     "title": "CSAIC Hack-AI-Thon",
     "url": "https://csaic-hackaithon.devpost.com/",
     "start_date": "Jan 08 - 11, 2027",
@@ -179,13 +193,6 @@
     "url": "https://defy-27.devpost.com/",
     "start_date": "Jan 08 - 10, 2027",
     "location": "VIT Chennai",
-    "source": "Devpost"
-  },
-  {
-    "title": "delete",
-    "url": "https://lancerhacks-x-32289.devpost.com/",
-    "start_date": "Feb 27 - 28, 2027",
-    "location": "Online",
     "source": "Devpost"
   },
   {
@@ -338,7 +345,7 @@
   {
     "title": "HackTheCure",
     "url": "https://hackthecure.devpost.com/",
-    "start_date": "Dec 27, 2026 - Jan 03, 2027",
+    "start_date": "Dec 27, 2026 - Jan 02, 2027",
     "location": "Online",
     "source": "Devpost"
   },
@@ -581,24 +588,10 @@
     "source": "Devpost"
   },
   {
-    "title": "Syntax Hacks 2026",
-    "url": "https://syntax-hacks-2026.devpost.com/",
-    "start_date": "Dec 14, 2026 - Jan 17, 2027",
-    "location": "Online",
-    "source": "Devpost"
-  },
-  {
     "title": "Tech to Treasure Hackathon",
     "url": "https://techtotreasure.devpost.com/",
     "start_date": "Mar 03 - 10, 2027",
     "location": "Tully Community Branch Library",
-    "source": "Devpost"
-  },
-  {
-    "title": "TechFiesta'27",
-    "url": "https://techfiesta-27.devpost.com/",
-    "start_date": "Dec 15 - 20, 2026",
-    "location": "Online",
     "source": "Devpost"
   },
   {
