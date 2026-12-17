@@ -303,7 +303,7 @@
   {
     "title": "H.A.R.D. Hack 2027",
     "url": "https://h-a-r-d-hack-2027.devpost.com/",
-    "start_date": "Jan 30 - 31, 2027",
+    "start_date": "Jan 23 - 24, 2027",
     "location": "University of California - Jacobs Hall",
     "source": "Devpost"
   },
@@ -324,7 +324,7 @@
   {
     "title": "hack55",
     "url": "https://hack55.devpost.com/",
-    "start_date": "Dec 18 - 21, 2026",
+    "start_date": "Jan 29 - Feb 01, 2027",
     "location": "Online",
     "source": "Devpost"
   },
@@ -553,6 +553,13 @@
     "source": "Devpost"
   },
   {
+    "title": "QTigerTraceX",
+    "url": "https://qtigertracex.devpost.com/",
+    "start_date": "Jan 02 - 04, 2027",
+    "location": "Chennai- tamilnadu",
+    "source": "Devpost"
+  },
+  {
     "title": "RebelHacks 2027",
     "url": "https://rebelhacks-2027.devpost.com/",
     "start_date": "Feb 20 - 21, 2027",
@@ -627,13 +634,6 @@
     "url": "https://ticket-to-hack.devpost.com/",
     "start_date": "Feb 20 - 21, 2027",
     "location": "Rice Hall",
-    "source": "Devpost"
-  },
-  {
-    "title": "U-Tec Hackathon Gamma",
-    "url": "https://u-tec-hackathon-gamma.devpost.com/",
-    "start_date": "Dec 17 - 18, 2026",
-    "location": "Bharatpur-11, Chitwan",
     "source": "Devpost"
   },
   {
@@ -792,13 +792,6 @@
     "source": "MLH"
   },
   {
-    "title": "Gainesville , Florida Code for Change",
-    "url": "https://code-4-change.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Code+for+Change",
-    "start_date": "JAN 30 - 31",
-    "location": "Gainesville, Florida, US In-Person Hardware Diversity",
-    "source": "MLH"
-  },
-  {
     "title": "Global Hack Week",
     "url": "https://ghw.mlh.com/",
     "start_date": "",
@@ -838,13 +831,6 @@
     "url": "https://datahacks.ds3ucsd.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=DataHacks",
     "start_date": "JAN 16 - 17",
     "location": "La Jolla, California, US In-Person",
-    "source": "MLH"
-  },
-  {
-    "title": "Leeds , West Yorkshire",
-    "url": "https://leedshack.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=LeedsHack+2027",
-    "start_date": "LeedsHack 20",
-    "location": "27 JAN 30 - 31 Leeds, West Yorkshire, GB In-Person",
     "source": "MLH"
   },
   {
@@ -950,6 +936,20 @@
     "url": "https://techacks.tech/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Techacks+5.0",
     "start_date": "Techacks 5",
     "location": ".0 JAN 15 - 16 Rajpura, Punjab, IN In-Person Beginner AI",
+    "source": "MLH"
+  },
+  {
+    "title": "Riverside , California RoseHack",
+    "url": "https://rosehackucr.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=RoseHack",
+    "start_date": "JAN 30 - 31",
+    "location": "Riverside, California, US In-Person Diversity Beginner",
+    "source": "MLH"
+  },
+  {
+    "title": "Santa Cruz , California Cruzhacks",
+    "url": "https://cruzhacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Cruzhacks",
+    "start_date": "JAN 15 - 17",
+    "location": "Santa Cruz, California, US In-Person Beginner AI",
     "source": "MLH"
   },
   {
