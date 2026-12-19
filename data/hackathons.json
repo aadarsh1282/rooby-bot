@@ -140,13 +140,6 @@
     "source": "Devpost"
   },
   {
-    "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
-    "url": "https://codethecure-winter-hackathon.devpost.com/",
-    "start_date": "Dec 19, 2026 - Jan 06, 2027",
-    "location": "Online",
-    "source": "Devpost"
-  },
-  {
     "title": "Columbia DevFest 2027",
     "url": "https://columbia-devfest-2027.devpost.com/",
     "start_date": "Feb 06 - 07, 2027",
@@ -326,13 +319,6 @@
     "url": "https://hack55.devpost.com/",
     "start_date": "Jan 29 - Feb 01, 2027",
     "location": "Online",
-    "source": "Devpost"
-  },
-  {
-    "title": "HackPHHS 2026 Winter",
-    "url": "https://hackphhs-2026-winter.devpost.com/",
-    "start_date": "Dec 18, 2026",
-    "location": "Morris Plains, NJ, USA",
     "source": "Devpost"
   },
   {
@@ -557,13 +543,6 @@
     "url": "https://nwhacks-2027.devpost.com/",
     "start_date": "Jan 16 - 17, 2027",
     "location": "UBC LSI Life Sciences Institute",
-    "source": "Devpost"
-  },
-  {
-    "title": "OVO Hack 48",
-    "url": "https://ovo-hack-48.devpost.com/",
-    "start_date": "Dec 18 - 20, 2026",
-    "location": "Online",
     "source": "Devpost"
   },
   {
@@ -883,6 +862,13 @@
     "source": "MLH"
   },
   {
+    "title": "Montreal , Quebec",
+    "url": "https://polyhacks.io/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=PolyHacks+2027",
+    "start_date": "PolyHacks 20",
+    "location": "27 JAN 30 - 31 Montreal, Quebec, CA In-Person Beginner",
+    "source": "MLH"
+  },
+  {
     "title": "North York , Ontario ElleHacks",
     "url": "https://ellehacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=ElleHacks",
     "start_date": "JAN 29 - 31",
@@ -1006,13 +992,6 @@
     "url": "https://nwhacks.io/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=nwHacks",
     "start_date": "JAN 16 - 17",
     "location": "Vancouver, British Columbia, CA In-Person",
-    "source": "MLH"
-  },
-  {
-    "title": "Vestal , NY HackBU",
-    "url": "https://hackbu.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=HackBU",
-    "start_date": "JAN 30 - 31",
-    "location": "Vestal, NY, US In-Person",
     "source": "MLH"
   },
   {
