@@ -224,6 +224,13 @@
     "source": "Devpost"
   },
   {
+    "title": "Devil-Hacks",
+    "url": "https://devil-hacks.devpost.com/",
+    "start_date": "Mar 08 - 12, 2027",
+    "location": "Sir Wilfrid Laurier Collegiate Institute",
+    "source": "Devpost"
+  },
+  {
     "title": "DevNetwork [API + Cloud + AI] Hackathon 2027",
     "url": "https://devnetwork-api-hackathon-2027.devpost.com/",
     "start_date": "Sep 03 - 10, 2027",
@@ -249,13 +256,6 @@
     "url": "https://eaglehacks2027.devpost.com/",
     "start_date": "Mar 12 - 14, 2027",
     "location": "Florida Gulf Coast University",
-    "source": "Devpost"
-  },
-  {
-    "title": "evensonarisnord",
-    "url": "https://evensonarisnord.devpost.com/",
-    "start_date": "Dec 31, 2026",
-    "location": "Online",
     "source": "Devpost"
   },
   {
@@ -324,7 +324,7 @@
   {
     "title": "Hack the Concrete Jungle: Las Vegas — CES 2027 Black Tech, AI & Business",
     "url": "https://htcj-las-vegas.devpost.com/",
-    "start_date": "Jan 03 - 10, 2027",
+    "start_date": "Jan 06 - 10, 2027",
     "location": "Hybrid: Las Vegas + Online (TBC)",
     "source": "Devpost"
   },
@@ -434,6 +434,13 @@
     "source": "Devpost"
   },
   {
+    "title": "HTCJ Fashion Tech Hackathon",
+    "url": "https://htcj-fashion-tech-hackathon.devpost.com/",
+    "start_date": "Mar 20, 2027",
+    "location": "Los Angeles — venue TBA",
+    "source": "Devpost"
+  },
+  {
     "title": "Innovation AI",
     "url": "https://innovation-ai.devpost.com/",
     "start_date": "Jan 15 - 22, 2027",
@@ -539,10 +546,24 @@
     "source": "Devpost"
   },
   {
+    "title": "Marina Winter STEM Challenge 2027",
+    "url": "https://marina-stem-winter-2027.devpost.com/",
+    "start_date": "Jan 01 - Mar 20, 2027",
+    "location": "Online",
+    "source": "Devpost"
+  },
+  {
     "title": "MEGA Hackathon 2027",
     "url": "https://megahackathon-27.devpost.com/",
     "start_date": "Feb 14 - 21, 2027",
     "location": "Online",
+    "source": "Devpost"
+  },
+  {
+    "title": "Mission AIRA A27",
+    "url": "https://mission-aira-a27.devpost.com/",
+    "start_date": "Feb 25 - 27, 2027",
+    "location": "ADITYA DEGREE COLLEGE KAKINADA",
     "source": "Devpost"
   },
   {
@@ -570,6 +591,13 @@
     "title": "Neighborhood Hacks: Accessibility Challenge 2027",
     "url": "https://neighborhood-hacks-access-27.devpost.com/",
     "start_date": "Jan 15 - 19, 2027",
+    "location": "Online",
+    "source": "Devpost"
+  },
+  {
+    "title": "New years goal hackothon",
+    "url": "https://thanksgiving-code.devpost.com/",
+    "start_date": "Jan 01 - 07, 2027",
     "location": "Online",
     "source": "Devpost"
   },
@@ -602,6 +630,13 @@
     "source": "Devpost"
   },
   {
+    "title": "QDSHacks 2027",
+    "url": "https://qdshacks-2027.devpost.com/",
+    "start_date": "Mar 13 - 14, 2027",
+    "location": "BCIT SE2",
+    "source": "Devpost"
+  },
+  {
     "title": "QTigerTraceX",
     "url": "https://qtigertracex.devpost.com/",
     "start_date": "Jan 02 - 04, 2027",
@@ -627,6 +662,13 @@
     "url": "https://rumad-appathon-sidequest-2027.devpost.com/",
     "start_date": "Mar 05 - 06, 2027",
     "location": "Rutgers University- Busch Student Center",
+    "source": "Devpost"
+  },
+  {
+    "title": "Ryze Hacks 2027",
+    "url": "https://ryzehacks-27.devpost.com/",
+    "start_date": "Jun 30 - Jul 21, 2027",
+    "location": "Online",
     "source": "Devpost"
   },
   {
@@ -725,6 +767,20 @@
     "url": "https://ticket-to-hack.devpost.com/",
     "start_date": "Feb 20 - 21, 2027",
     "location": "Rice Hall",
+    "source": "Devpost"
+  },
+  {
+    "title": "TreeHacks 2027",
+    "url": "https://treehacks-2027.devpost.com/",
+    "start_date": "Feb 12 - 13, 2027",
+    "location": "duvhc",
+    "source": "Devpost"
+  },
+  {
+    "title": "UBC UX Hub: UXathon 2027",
+    "url": "https://uxathon-2027.devpost.com/",
+    "start_date": "Jan 09 - 10, 2027",
+    "location": "Irving K. Barber Library",
     "source": "Devpost"
   },
   {
