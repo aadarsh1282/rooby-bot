@@ -469,13 +469,6 @@
     "source": "Devpost"
   },
   {
-    "title": "JanHacks™ 2027",
-    "url": "https://janhacks-2027.devpost.com/",
-    "start_date": "Jan 01 - Mar 01, 2027",
-    "location": "Online",
-    "source": "Devpost"
-  },
-  {
     "title": "JerseyJam",
     "url": "https://jerseyjam.devpost.com/",
     "start_date": "Jan 23 - 30, 2027",
@@ -539,20 +532,6 @@
     "source": "Devpost"
   },
   {
-    "title": "MACHINE AGE",
-    "url": "https://machineage.devpost.com/",
-    "start_date": "Jan 01 - Mar 31, 2027",
-    "location": "Online",
-    "source": "Devpost"
-  },
-  {
-    "title": "Marina Winter STEM Challenge 2027",
-    "url": "https://marina-stem-winter-2027.devpost.com/",
-    "start_date": "Jan 01 - Mar 20, 2027",
-    "location": "Online",
-    "source": "Devpost"
-  },
-  {
     "title": "MEGA Hackathon 2027",
     "url": "https://megahackathon-27.devpost.com/",
     "start_date": "Feb 14 - 21, 2027",
@@ -591,13 +570,6 @@
     "title": "Neighborhood Hacks: Accessibility Challenge 2027",
     "url": "https://neighborhood-hacks-access-27.devpost.com/",
     "start_date": "Jan 15 - 19, 2027",
-    "location": "Online",
-    "source": "Devpost"
-  },
-  {
-    "title": "New years goal hackothon",
-    "url": "https://thanksgiving-code.devpost.com/",
-    "start_date": "Jan 01 - 07, 2027",
     "location": "Online",
     "source": "Devpost"
   },
@@ -714,13 +686,6 @@
     "source": "Devpost"
   },
   {
-    "title": "Steel City Codes Healthcare Hackathon",
-    "url": "https://scc-healthcare-hackathon.devpost.com/",
-    "start_date": "Jan 01 - 15, 2027",
-    "location": "Online",
-    "source": "Devpost"
-  },
-  {
     "title": "Stevens QuackHacks 2027",
     "url": "https://stevens-quackhacks-27.devpost.com/",
     "start_date": "Feb 06 - 07, 2027",
@@ -753,6 +718,13 @@
     "url": "https://svchackathon2027.devpost.com/",
     "start_date": "May 08, 2027",
     "location": "Gary Knutzen Cardinal Center",
+    "source": "Devpost"
+  },
+  {
+    "title": "Swift Hacks",
+    "url": "https://swifthacks.devpost.com/",
+    "start_date": "Jan 15 - Feb 07, 2027",
+    "location": "Online",
     "source": "Devpost"
   },
   {
